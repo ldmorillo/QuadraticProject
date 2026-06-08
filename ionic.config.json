@@ -1,0 +1,7 @@
+{
+  "name": "QuadraticProject",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
