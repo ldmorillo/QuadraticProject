@@ -13,14 +13,14 @@ export const routes: Routes = [
   },
   {
     path: 'presentacion',
-    loadComponent: () => import('./presentacion/presentacion.page').then( m => m.PresentacionPage)
+    loadComponent: () => import('./pages/presentacion/presentacion.page').then( m => m.PresentacionPage)
   },
   {
     path: 'multiplicacion',
-    loadComponent: () => import('./multiplicacion/multiplicacion.page').then( m => m.MultiplicacionPage)
+    loadComponent: () => import('./pages/multiplicacion/multiplicacion.page').then( m => m.MultiplicacionPage)
   },
   {
     path: 'cuadratica',
-    loadComponent: () => import('./cuadratica/cuadratica.page').then( m => m.CuadraticaPage)
+    loadComponent: () => import('./pages/cuadratica/cuadratica.page').then( m => m.CuadraticaPage)
   },
 ];
