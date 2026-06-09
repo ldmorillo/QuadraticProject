@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Fórmula Cuadrática</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-item>
+    <ion-label position="floating">Valor de A</ion-label>
+    <ion-input type="number" [(ngModel)]="a"></ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-label position="floating">Valor de B</ion-label>
+    <ion-input type="number" [(ngModel)]="b"></ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-label position="floating">Valor de C</ion-label>
+    <ion-input type="number" [(ngModel)]="c"></ion-input>
+  </ion-item>
+
+  <ion-button expand="block" (click)="calcular()">Calcular</ion-button>
+
+  <ion-card *ngIf="resultado">
+    <ion-card-content>
+      <h2>Resultado:</h2>
+      <p>{{ resultado }}</p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
